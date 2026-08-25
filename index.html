@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>VideoCraft Studio | Video Requests</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <div class="logo">
+      <span>VIDEO</span>CRAFT
+    </div>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#request">Request Video</a>
+      <a href="#process">How It Works</a>
+    </div>
+
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <div class="badge">
+        🎬 VIDEO CREATION STUDIO
+      </div>
+
+      <h1>
+        Your Idea.
+        <span>Our Video.</span>
+      </h1>
+
+      <p>
+        Tell us what kind of video you want and provide
+        your requirements. We'll receive your request
+        and get back to you.
+      </p>
+
+      <a href="#request" class="hero-button">
+        Start Your Video Request →
+      </a>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+      <div class="video-circle">
+        ▶
+      </div>
+
+      <div class="floating-card card-one">
+        🎨 Creative
+      </div>
+
+      <div class="floating-card card-two">
+        ✨ Professional
+      </div>
+
+      <div class="floating-card card-three">
+        🎬 Video
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROCESS -->
+
+  <section class="process" id="process">
+
+    <div class="section-title">
+
+      <div class="badge">
+        HOW IT WORKS
+      </div>
+
+      <h2>
+        From Idea To <span>Video</span>
+      </h2>
+
+    </div>
+
+
+    <div class="process-grid">
+
+      <div class="process-card">
+        <div class="process-number">01</div>
+        <div class="process-icon">📝</div>
+        <h3>Describe</h3>
+        <p>
+          Tell us exactly what video you want.
+        </p>
+      </div>
+
+
+      <div class="process-card">
+        <div class="process-number">02</div>
+        <div class="process-icon">📨</div>
+        <h3>Send</h3>
+        <p>
+          Submit your request using the form.
+        </p>
+      </div>
+
+
+      <div class="process-card">
+        <div class="process-number">03</div>
+        <div class="process-icon">🎬</div>
+        <h3>Create</h3>
+        <p>
+          We review your idea and work on your video.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- REQUEST -->
+
+  <section class="request-section" id="request">
+
+    <div class="section-title">
+
+      <div class="badge">
+        🚀 VIDEO REQUEST
+      </div>
+
+      <h2>
+        Tell Us About Your <span>Video</span>
+      </h2>
+
+      <p>
+        Complete the form below to send your video request.
+      </p>
+
+    </div>
+
+
+    <form
+      id="videoForm"
+      class="request-form"
+      action="https://formsubmit.co/srivenkatpavansaichanda@gmail.com"
+      method="POST"
+      enctype="multipart/form-data"
+    >
+
+      <!-- FORMSUBMIT SETTINGS -->
+
+      <input
+        type="hidden"
+        name="_subject"
+        value="🎬 NEW VIDEO REQUEST"
+      >
+
+      <input
+        type="hidden"
+        name="_template"
+        value="table"
+      >
+
+      <input
+        type="hidden"
+        name="_captcha"
+        value="false"
+      >
+
+      <input
+        type="hidden"
+        name="_next"
+        value="success.html"
+      >
+
+
+      <!-- CUSTOMER -->
+
+      <div class="form-row">
+
+        <div class="form-group">
+
+          <label for="name">
+            👤 Your Name
+          </label>
+
+          <input
+            id="name"
+            type="text"
+            name="Customer Name"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required
+          >
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="email">
+            📧 Gmail Address
+          </label>
+
+          <input
+            id="email"
+            type="email"
+            name="Customer Gmail"
+            placeholder="example@gmail.com"
+            autocomplete="email"
+            required
+          >
+
+        </div>
+
+      </div>
+
+
+      <!-- VIDEO TYPE -->
+
+      <div class="form-row">
+
+        <div class="form-group">
+
+          <label for="videoType">
+            🎬 Video Type
+          </label>
+
+          <select
+            id="videoType"
+            name="Video Type"
+            required
+          >
+
+            <option value="">
+              Select video type
+            </option>
+
+            <option>YouTube Video</option>
+            <option>YouTube Short</option>
+            <option>Instagram Reel</option>
+            <option>Advertisement</option>
+            <option>Birthday Video</option>
+            <option>School Project</option>
+            <option>Business Video</option>
+            <option>Presentation Video</option>
+            <option>Other</option>
+
+          </select>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="duration">
+            ⏱️ Video Duration
+          </label>
+
+          <select
+            id="duration"
+            name="Video Duration"
+            required
+          >
+
+            <option value="">
+              Select duration
+            </option>
+
+            <option>Under 30 seconds</option>
+            <option>30 seconds - 1 minute</option>
+            <option>1 - 3 minutes</option>
+            <option>3 - 5 minutes</option>
+            <option>5 - 10 minutes</option>
+            <option>More than 10 minutes</option>
+
+          </select>
+
+        </div>
+
+      </div>
+
+
+      <!-- STYLE -->
+
+      <div class="form-group">
+
+        <label for="style">
+          🎨 Video Style
+        </label>
+
+        <select
+          id="style"
+          name="Preferred Style"
+          required
+        >
+
+          <option value="">
+            Select a style
+          </option>
+
+          <option>Cinematic</option>
+          <option>Realistic</option>
+          <option>3D Animation</option>
+          <option>AI Video</option>
+          <option>Cartoon</option>
+          <option>Professional</option>
+          <option>Educational</option>
+          <option>Gaming</option>
+          <option>No Preference</option>
+
+        </select>
+
+      </div>
+
+
+      <!-- MAIN DESCRIPTION -->
+
+      <div class="form-group">
+
+        <label for="description">
+          📝 Describe Your Video
+        </label>
+
+        <textarea
+          id="description"
+          name="Video Description"
+          rows="9"
+          maxlength="3000"
+          placeholder="Describe your video idea in detail...
+
+Example:
+
+I want a cinematic video about space.
+The video should show planets, stars and
+a futuristic spaceship.
+
+I want dramatic music and smooth transitions."
+          required
+        ></textarea>
+
+        <div class="character-count">
+          <span id="charCount">0</span>/3000
+        </div>
+
+      </div>
+
+
+      <!-- EXTRA INSTRUCTIONS -->
+
+      <div class="form-group">
+
+        <label for="extra">
+          💡 Extra Instructions
+        </label>
+
+        <textarea
+          id="extra"
+          name="Extra Instructions"
+          rows="5"
+          maxlength="1500"
+          placeholder="Music, text, colors, characters, effects, voice-over, etc."
+        ></textarea>
+
+      </div>
+
+
+      <!-- REFERENCE FILE -->
+
+      <div class="form-group">
+
+        <label>
+          📎 Reference File
+          <span class="optional">
+            Optional
+          </span>
+        </label>
+
+        <div class="upload-box">
+
+          <div class="upload-icon">
+            📁
+          </div>
+
+          <h3>
+            Upload a reference
+          </h3>
+
+          <p>
+            Add an image or video that helps explain your idea.
+          </p>
+
+          <input
+            id="reference"
+            type="file"
+            name="Reference File"
+            accept="image/*,video/*"
+          >
+
+          <label
+            for="reference"
+            class="upload-button"
+          >
+            Choose File
+          </label>
+
+          <div id="fileName">
+            No file selected
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- AGREEMENT -->
+
+      <label class="checkbox-row">
+
+        <input
+          type="checkbox"
+          id="agree"
+          required
+        >
+
+        <span>
+          I confirm that the information I provided is correct.
+        </span>
+
+      </label>
+
+
+      <!-- SEND -->
+
+      <button
+        id="submitButton"
+        type="submit"
+        class="submit-button"
+      >
+
+        <span id="buttonText">
+          🚀 SEND VIDEO REQUEST
+        </span>
+
+      </button>
+
+
+      <div class="security-note">
+        🔒 Your information is securely submitted for processing.
+      </div>
+
+    </form>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="logo">
+      <span>VIDEO</span>CRAFT
+    </div>
+
+    <p>
+      © 2026 VideoCraft Studio
+    </p>
+
+    <p class="email-footer">
+      Video requests are sent to our studio email.
+    </p>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
